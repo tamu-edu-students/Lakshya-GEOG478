@@ -1,0 +1,48 @@
+
+h4, h5 { margin: 0; }
+h1 { margin-bottom: 0.5em; }
+h3 { margin-bottom: 0.5em; }
+h1 { text-align: center; }
+.contact-row {
+    display: flex;
+    justify-content: space-between; /* pushes left & right apart */
+    align-items: flex-start;
+    width: 100%;
+}
+
+.contact {
+    text-align: left;
+}
+
+.address {
+    text-align: right;
+}
+.contact, .address, .summary {
+    font-weight: normal;
+}
+.line{
+      display:flex;
+      align-items:flex-start;
+      justify-content:space-between;
+      gap: 16px;
+      font-size: 14px;
+      margin: 2px 0;
+    }
+.work-experience-title {
+    text-align: center;
+}
+.projects-title {
+    text-align: center;
+}
+.projects{
+    text-align: center;
+}
+.GIS-intern{
+    text-align: center;
+}
+.left {
+    font-weight: bold;
+}
+.right {
+    font-weight: bold;
+}
